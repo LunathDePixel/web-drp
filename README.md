@@ -41,7 +41,8 @@ This gives you both the daemon and harness binaries, with both finding the SDK l
 
 Run it with one access token per line in a file, so they stay out of your shell history:
 
-DISCORD_APPLICATION_ID=the app id harness/harness < tokens.txt
+DISCORD_APPLICATION_ID=the app id
+harness/harness < tokens.txt
 
 Passing the tokens as arguments still works too.
 

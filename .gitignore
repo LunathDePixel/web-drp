@@ -1,0 +1,6 @@
+sdk/
+DiscordSocialSdk-*.zip
+daemon/daemon
+harness/harness
+daemon.sock
+*.log
